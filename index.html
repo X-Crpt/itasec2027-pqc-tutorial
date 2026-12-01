@@ -143,7 +143,7 @@ p { margin: 0; }
 /* ---------- Program ---------- */
 .program { margin-top: 32px; display: grid; gap: 10px; }
 .slot {
-  display: grid; grid-template-columns: 96px 80px minmax(0, 1fr);
+  display: grid; grid-template-columns: 80px minmax(0, 1fr);
   gap: 20px; align-items: center; background: var(--bg);
   border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px;
 }
@@ -305,8 +305,28 @@ footer .flogos img.smilies { height: 32px; width: auto; }
     </div>
 
     <div class="program">
-      <div class="slot"><span class="tbd">TBD</span>
-        <div class="what"><strong>Program to be announced</strong></div></div>
+      <div class="slot"><span class="dur">10 min</span>
+        <div class="what"><strong>Introduction</strong>
+        <span>PQC deployment on embedded systems; tutorial goals and terminology<br>Alessandra Dolmeta</span></div></div>
+      <div class="slot design"><span class="dur">45 min</span>
+        <div class="what"><strong>Hardware/software design for PQC</strong>
+        <span>Workload characterization, computational and memory bottlenecks, and accelerator integration on RISC-V<br>Alessandra Dolmeta</span></div></div>
+      <div class="slot break"><span class="dur">15 min</span>
+        <div class="what"><strong>Break</strong></div></div>
+      <div class="slot sec"><span class="dur">45 min</span>
+        <div class="what"><strong>Secure implementation of PQC and Certification Challenges</strong>
+        <span>Alessandro Savino</span></div></div>
+      <div class="slot"><span class="dur">20 min</span>
+        <div class="what"><strong>Integrated discussion and Q&amp;A</strong>
+        <span>Alessandra Dolmeta and Alessandro Savino</span></div></div>
+      <div class="slot break"><span class="dur">15 min</span>
+        <div class="what"><strong>Break</strong></div></div>
+      <div class="slot design"><span class="dur">20 min</span>
+        <div class="what"><strong>Design case studies and demonstration</strong>
+        <span>Examples of PQC kernels and the effect of acceleration on complete operations</span></div></div>
+      <div class="slot sec"><span class="dur">20 min</span>
+        <div class="what"><strong>Security case study or demonstration</strong>
+        <span>An illustrative attack, evaluation method, or countermeasure</span></div></div>
     </div>
   </div>
 </section>
